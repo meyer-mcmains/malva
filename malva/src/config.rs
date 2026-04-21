@@ -379,6 +379,8 @@ pub enum DeclarationOrder {
     Smacss,
     /// Order properties applying outside the box model, moving inward to intrinsic changes.
     Concentric,
+    /// Order properties into logical groups.
+    Clean,
 }
 
 #[derive(Clone, Debug, Default)]

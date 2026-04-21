@@ -1,7 +1,9 @@
+pub use clean::compare_in_clean;
 pub use concentric::compare_in_concentric;
 pub use smacss::compare_in_smacss;
 use std::{cmp::Ordering, ops::ControlFlow};
 
+mod clean;
 mod concentric;
 mod smacss;
 

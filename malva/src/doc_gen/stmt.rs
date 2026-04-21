@@ -492,6 +492,10 @@ fn format_statements<'s>(
                             sortable_decls
                                 .sort_by(|(a, _), (b, _)| sort_decl::compare_in_concentric(a, b));
                         }
+                        DeclarationOrder::Clean => {
+                            sortable_decls
+                                .sort_by(|(a, _), (b, _)| sort_decl::compare_in_clean(a, b));
+                        }
                     }
                     if is_first_stmt_or_decls_group {
                         is_first_stmt_or_decls_group = false;

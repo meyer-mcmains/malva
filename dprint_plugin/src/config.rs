@@ -184,6 +184,7 @@ pub(crate) fn resolve_config(
                 "alphabetical" => Some(DeclarationOrder::Alphabetical),
                 "smacss" => Some(DeclarationOrder::Smacss),
                 "concentric" => Some(DeclarationOrder::Concentric),
+                "clean" => Some(DeclarationOrder::Clean),
                 _ => {
                     diagnostics.push(ConfigurationDiagnostic {
                         property_name: "declarationOrder".into(),
