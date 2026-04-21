@@ -178,6 +178,10 @@
           "description": "Order properties applying outside the box model, moving inward to intrinsic changes. Unknown properties won't be sorted."
         },
         {
+          "const": "clean",
+          "description": "Order properties into logical groups. Unknown properties won't be sorted."
+        },
+        {
           "const": null,
           "description": "Don't sort CSS declarations."
         }
