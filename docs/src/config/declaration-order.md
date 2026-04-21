@@ -7,6 +7,7 @@ Here're the available strategies:
 - `alphabetical`: Order in a simple alphabetical manner from a - z. This strategy will also sort unknown properties.
 - `smacss`: Order from most important, flow affecting properties, to least important properties. Unknown properties won't be sorted.
 - `concentric`: Order properties applying outside the box model, moving inward to intrinsic changes. Unknown properties won't be sorted.
+- `clean`: Order properties into logical groups. Unknown properties won't be sorted.
 
 For more detail, please read [https://github.com/Siilwyn/css-declaration-sorter](https://github.com/Siilwyn/css-declaration-sorter).
 
@@ -58,6 +59,18 @@ div {
 ## Example for `"concentric"`
 
 [Playground](https://malva-play.vercel.app/?code=H4sIAAAAAAAAA0vJLFOo5lJQKM9MKcmwUjCwBrIzUjPTM0qgnJTM4oKcxEorhbSc1AprrloAWvsmnjEAAAA%3D&config=H4sIAAAAAAAAA6vmUlBQSklNzkksSizJzM%2FzL0pJLVKyUlBKzs9LTs0rKcpMVuKqBQA32QzHJgAAAA%3D%3D&syntax=scss)
+
+```css
+div {
+  display: flex;
+  width: 0;
+  height: 0;
+}
+```
+
+## Example for `"clean"`
+
+[Playground](https://malva-play.vercel.app/?code=H4sIAAAAAAAAA0vJLFOo5lJQKM9MKcmwUjCwBrIzUjPTM0qgnJTM4oKcxEorhbSc1AprrloAWvsmnjEAAAA%3D&config=H4sIAAAAAAAAA6vmUlBQSklNzkksSizJzM%2FzL0pJLVKyUlBKzklNzFPiqgUAOJJuKyEAAAA%3D&syntax=scss)
 
 ```css
 div {
